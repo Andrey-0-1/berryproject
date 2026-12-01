@@ -6,4 +6,4 @@ Enkel API-tjeneste bygget med Python, Flask og SQLite som henter ut data fra dat
 
 1. Installer Flask:
    ```bash
-   pip install flask
+   pip install flask# berryproject
